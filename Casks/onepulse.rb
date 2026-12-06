@@ -1,6 +1,6 @@
 cask "onepulse" do
-  version "1.0.9"
-  sha256 "6c0cb0f217fee44aebe7e2144ec006f901a0448d96e2a32beac9dddc6ecaa601"
+  version "1.0.10"
+  sha256 "bcaccda46d68a0da99f085e7492302e274278a5ea4d97c0a4abeb159c1cc6bb8"
 
   url "https://github.com/jhasubhash/onepulse-releases/releases/download/v#{version}/OnePulse-#{version}.dmg"
   name "OnePulse"
