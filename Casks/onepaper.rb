@@ -1,6 +1,6 @@
 cask "onepaper" do
-  version "1.3.4"
-  sha256 "6a9b9beef973120041575a8adbc03efd1c7b620b777ce7631f01297eee80a71a"
+  version "1.3.5"
+  sha256 "35bba435836589760504ccc8c11a18f99d1cac58cfc52234937da71204e4c7c1"
 
   url "https://github.com/jhasubhash/onepaper-releases/releases/download/v#{version}/OnePaper-#{version}.dmg"
   name "OnePaper"
